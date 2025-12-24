@@ -1,0 +1,4 @@
+.env
+models/esg_model_v1/model.safetensors
+*.mp4
+__pycache__/

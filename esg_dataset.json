@@ -1,0 +1,26 @@
+[
+  {
+    "tokens": ["Microsoft", "aims", "to", "reduce", "Scope", "1", "emissions", "by", "25", "percent", "by", "2030", "."],
+    "ner_tags": [0, 0, 0, 0, 1, 2, 2, 0, 3, 4, 0, 7, 0]
+  },
+  {
+    "tokens": ["Total", "water", "withdrawal", "was", "5.4", "million", "cubic", "meters", "in", "2022", "."],
+    "ner_tags": [1, 2, 2, 0, 3, 4, 5, 6, 0, 7, 0]
+  },
+  {
+    "tokens": ["We", "increased", "renewable", "energy", "use", "to", "80", "GWh", "."],
+    "ner_tags": [0, 0, 1, 2, 2, 0, 3, 5, 0]
+  },
+  {
+    "tokens": ["Diversity", "in", "tech", "roles", "grew", "to", "45", "%", "last", "year", "."],
+    "ner_tags": [1, 2, 2, 2, 0, 0, 3, 4, 7, 8, 0]
+  },
+  {
+    "tokens": ["The", "group", "recycled", "250", "tons", "of", "plastic", "waste", "."],
+    "ner_tags": [0, 0, 0, 3, 5, 0, 1, 2, 0]
+  },
+  {
+  "tokens": ["The", "facility", "released", "45,000", "tons", "of", "CO2", "."],
+  "ner_tags": [0, 0, 0, 3, 5, 0, 1, 0] 
+}
+]
